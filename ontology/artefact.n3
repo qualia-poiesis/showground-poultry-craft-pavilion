@@ -1,0 +1,19 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion> a poiesis:CivicStructure ;
+    dct:title "Showground craft pavilion" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#socket-stocking-aref> ;
+    poiesis:hasSelfhoodRecord <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#selfhood> ;
+    poiesis:hasAgencyRecord <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#agency> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#socket_entry_threshold> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#socket_story_plaque> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#socket_vehicle_bay> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#socket_utility_hookup> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#socket_planting_aref> ;
+    poiesis:curbMassKg "9000.0"^^xsd:decimal ;
+    poiesis:groundContact "plinth_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .

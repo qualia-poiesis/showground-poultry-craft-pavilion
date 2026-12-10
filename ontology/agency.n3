@@ -1,0 +1,10 @@
+@prefix charter: <https://qualia.poiesis.org/charter/> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+
+# Human-agency binding for Showground craft pavilion. People-led civics stay distinct from government civic readings.
+<https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#agency> a charter:AgencyBinding ;
+    charter:protects charter:HumanAgency, charter:Custodianship ;
+    charter:requirement <https://qualia.poiesis.org/req/REQ-CIVICS-001> ;
+    charter:note "Custodianship is held by natural persons and community stewards under the Permissive Commons." .
+
+<https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion> poiesis:hasAgencyRecord <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#agency> .

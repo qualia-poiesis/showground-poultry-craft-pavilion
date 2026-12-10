@@ -1,0 +1,6 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion> a poiesis:EngineeredArtefact ;
+    dct:title "Showground craft pavilion" ;
+    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#artefact> .

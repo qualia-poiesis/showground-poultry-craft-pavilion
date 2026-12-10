@@ -1,0 +1,268 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion",
+  "slug": "showground-poultry-craft-pavilion",
+  "title": "Showground craft pavilion",
+  "source_repo": "poiesis",
+  "asset_class": "prop_structure",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -12.4,
+      0.0,
+      -8.2
+    ],
+    "aabb_max_m": [
+      12.4,
+      6.4286,
+      9.4
+    ],
+    "bounding_sphere_m": 18.6,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": true
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/showground-poultry-craft-pavilion-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/showground-poultry-craft-pavilion.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "box",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": "dist/lods/lod2.10d",
+      "not_applicable_reason": null,
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/showground-poultry-craft-pavilion-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "static",
+      "mass_kg": 9000.0,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_prop_structure",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 22.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 4,
+      "root_joint_index": 0
+    },
+    "ik_targets": [],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "pavilion_door_swing",
+      "clips": {
+        "pavilion_door_swing": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "entry_portal_doors_open_close": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "ventilation_or_sun_louvre_track": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.0
+        }
+      }
+    },
+    "not_applicable_reason": null
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trigger_portal_enter_pavilion",
+        "shape": "sphere",
+        "radius_m": 16.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trig_portal_enter_interior",
+        "shape": "sphere",
+        "radius_m": 16.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trig_story_capsule_anchor",
+        "shape": "sphere",
+        "radius_m": 16.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trig_inspect_stewardship_charter",
+        "shape": "sphere",
+        "radius_m": 16.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trigger_steward_charter_inspect",
+        "shape": "sphere",
+        "radius_m": 16.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trigger_dusk_architectural_lighting",
+        "shape": "sphere",
+        "radius_m": 16.0,
+        "kind": "civic_trigger"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "poiesis:EnterablePortal",
+        "id": "socket_entry_threshold",
+        "max_concurrent": 8
+      },
+      {
+        "affordance_iri": "poiesis:VehicleBay",
+        "id": "socket_vehicle_bay",
+        "max_concurrent": 4
+      },
+      {
+        "affordance_iri": "poiesis:UtilityHookup",
+        "id": "socket_utility_hookup",
+        "max_concurrent": 4
+      },
+      {
+        "affordance_iri": "poiesis:hasPlantingSocket",
+        "id": "socket_planting_aref",
+        "max_concurrent": 4
+      },
+      {
+        "affordance_iri": "poiesis:hasStockingSocket",
+        "id": "socket_stocking_aref",
+        "max_concurrent": 2
+      },
+      {
+        "affordance_iri": "poiesis:StoryCapsule",
+        "id": "socket_story_plaque",
+        "max_concurrent": 1
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/showground-poultry-craft-pavilion-albedo.png",
+      "normal": "dist/showground-poultry-craft-pavilion-normal.png",
+      "orm": "dist/showground-poultry-craft-pavilion-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.primary",
+          "entry": "dist/showground-poultry-craft-pavilion-cue.qac",
+          "loudness_db_1m": 62.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/showground-poultry-craft-pavilion-field.emf",
+      "m64_entry": "dist/showground-poultry-craft-pavilion-material.m64"
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2013,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/artefact.q42"
+    },
+    "geodetic_note": "Rounded public waypoint centroid for the strata column. Not a residence and not a street address."
+  }
+}

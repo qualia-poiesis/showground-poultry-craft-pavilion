@@ -1,0 +1,10 @@
+@prefix charter: <https://qualia.poiesis.org/charter/> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+
+# Selfhood binding for Showground craft pavilion. Natural persons keep moral rights and human dignity.
+<https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#selfhood> a charter:SelfhoodBinding ;
+    charter:protects charter:HumanDignity, charter:MoralRights, charter:Selfhood ;
+    charter:holderClass charter:NaturalPerson ;
+    charter:note "This record does not mint a personal identifier and does not name a dwelling." .
+
+<https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion> poiesis:hasSelfhoodRecord <https://qualia.poiesis.org/entities/showground-poultry-craft-pavilion#selfhood> .

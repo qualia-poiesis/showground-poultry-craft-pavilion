@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 52544,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-poultry-craft-pavilion\\dist\\showground-poultry-craft-pavilion.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-poultry-craft-pavilion/dist/showground-poultry-craft-pavilion.10d",
     "sha256": "a4a0c594e9374b889001c7b0ab551801f057d470b445fb89639b61b13a57e6f5"
   },
   "textures": {

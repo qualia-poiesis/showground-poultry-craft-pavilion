@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 43.86025619506836,
     "screen_space_ao_available": true,
@@ -52,24 +52,29 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 2528,
-    "vertex_count": 1296,
+    "triangle_count": 2624,
+    "vertex_count": 1344,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 52544,
-    "path": "\\/?/<workspace>/poiesis/showground-poultry-craft-pavilion/dist/showground-poultry-craft-pavilion.10d",
-    "sha256": "a4a0c594e9374b889001c7b0ab551801f057d470b445fb89639b61b13a57e6f5"
+    "bytes": 55616,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-poultry-craft-pavilion\\dist\\showground-poultry-craft-pavilion.10d",
+    "sha256": "c7547228a2231cc809d0f6be62ac75a2c37be6e99987d3685a9de867a503db50"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-poultry-craft-pavilion.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-poultry-craft-pavilion\\dist\\showground-poultry-craft-pavilion.hmc",
+    "hmc_sha256": "00486aaf1f706f03cc1e3428089f71e8028660e10f152018db05bd313e35ba3a",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 322076,
+      "bytes": 695525,
       "camera_distance_applied": 43.86025619506836,
       "camera_distance_requested": 43.86025619506836,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "b791176e4b9bc553b3a8f6753c4b052b21431bfc36adc3728615cb3637045a25",
-      "width": 2048
+      "height": 768,
+      "sha256": "8d44ab1873423b99ed6ec8fde88cdf7496957e8dbc80ccd5d81cd9b81a6f96ac",
+      "width": 768
     },
     {
-      "bytes": 188119,
+      "bytes": 675743,
       "camera_distance_applied": 43.86025619506836,
       "camera_distance_requested": 43.86025619506836,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "f18fc1f973b9325cee02923aa4a599428dc5e7daf3b127705198ace88e0412d0",
-      "width": 2048
+      "height": 768,
+      "sha256": "ccbbceaf7346ee962bbdd49475e056b1fabbf84fd0868b50156d3a9d46445dbe",
+      "width": 768
     },
     {
-      "bytes": 245619,
+      "bytes": 682352,
       "camera_distance_applied": 43.86025619506836,
       "camera_distance_requested": 43.86025619506836,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "37c0dd7838ed93edf01d0db6792c271ed9046f464acde143cdef7c5e87daf8a3",
-      "width": 2048
+      "height": 768,
+      "sha256": "a73e3fc06c878e6c80c077828d5c158bc4ab193b51d286182e8e287dc7851f62",
+      "width": 768
     }
   ]
 }

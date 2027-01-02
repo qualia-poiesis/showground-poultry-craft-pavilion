@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 55616,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-poultry-craft-pavilion\\dist\\showground-poultry-craft-pavilion.10d",
+    "path": "showground-poultry-craft-pavilion/dist/showground-poultry-craft-pavilion.10d",
     "sha256": "c7547228a2231cc809d0f6be62ac75a2c37be6e99987d3685a9de867a503db50"
   },
   "textures": {
     "asset_key": "outputs/showground-poultry-craft-pavilion.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-poultry-craft-pavilion\\dist\\showground-poultry-craft-pavilion.hmc",
+    "hmc_path": "showground-poultry-craft-pavilion/dist/showground-poultry-craft-pavilion.hmc",
     "hmc_sha256": "00486aaf1f706f03cc1e3428089f71e8028660e10f152018db05bd313e35ba3a",
     "requested": 0,
     "resident": 0
